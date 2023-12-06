@@ -54,10 +54,18 @@
 |50| | | | |
 
 ## Rarity Table
-| Rarity | Chances |
-| ------ | ------- |
-| Common | |
-| Uncommon ||
-| Rare ||
-| Epic ||
-| Legendary ||
+| Rarity    | Chances (%) |
+| --------- | ----------- |
+| Common    | 55          |
+| Uncommon  | 30          |
+| Rare      | 10          |
+| Epic      | 4           |
+| Legendary | 1           |
+
+## Shiny Table
+| Coloring | Chances (%) |
+| -------- | ----------- |
+| Standard | 89.4999     |
+| Shiny    | 10          |
+| Golden   | 0.5         |
+| Rainbow  | 0.0001      |
