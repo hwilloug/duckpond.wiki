@@ -110,18 +110,18 @@
 |10| | | Legendary | | ||
 
 ### Pack 5
-|#| Duck | Sprite | Rarity | Price | Income |
-|-| ---- | ------ | ------ | ----- | ------ |
-|1| | | Common | | ||
-|2| | | Common | | ||
-|3| | | Common | | ||
-|4| | | Uncommon | | ||
-|5| | | Uncommon | | ||
-|6| | | Uncommon | | ||
-|7| | | Rare | | ||
-|8| | | Rare | | ||
-|9| | | Epic | | ||
-|10| | | Legendary | | ||
+|#| Duck | Sprite | Rarity | Chances (%) | Price | Income |
+|-| ---- | ------ | ------ | ----------- | ----- | ------ |
+|1| | | Common | 25 | || |
+|2| | | Common | 20 | |||
+|3| | | Common | 15 | |||
+|4| | | Uncommon | 10 | |||
+|5| | | Uncommon | 9 | |||
+|6| | | Uncommon | 7 | |||
+|7| | | Rare | 5 | |||
+|8| | | Rare | 5 | |||
+|9| | | Epic | 3 | |||
+|10| | | Legendary | 1 | | ||
 
 ## Rarity Table
 | Rarity    | Chances (%) |
