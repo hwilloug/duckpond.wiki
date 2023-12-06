@@ -1,3 +1,5 @@
+## Ducks Table
+
 |#| Duck | Sprite | Conservation Status | Rarity |
 |-| ---- | ------ | ------------------- | ------ |
 |1| Bufflehead       | ![bufflehead](https://github.com/hwilloug/duckpond/blob/main/AespriteSrc/bufflehead-Sheet.png?raw=true)| LC        | |
@@ -50,3 +52,12 @@
 |48| | | | |
 |49| | | | |
 |50| | | | |
+
+## Rarity Table
+| Rarity | Chances |
+| ------ | ------- |
+| Common | |
+| Uncommon ||
+| Rare ||
+| Epic ||
+| Legendary ||
