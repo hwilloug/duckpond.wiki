@@ -65,7 +65,7 @@
 |7| | | Rare | | ||
 |8| | | Rare | | ||
 |9| | | Epic | | ||
-|10| | Legendary | | | ||
+|10| | | Legendary | | ||
 
 ### Pack 2
 |#| Duck | Sprite | Rarity | Price | Income |
@@ -79,7 +79,7 @@
 |7| | | Rare | | ||
 |8| | | Rare | | ||
 |9| | | Epic | | ||
-|10| | Legendary | | | ||
+|10| | | Legendary | | ||
 
 ### Pack 3
 |#| Duck | Sprite | Rarity | Price | Income |
@@ -93,7 +93,7 @@
 |7| | | Rare | | ||
 |8| | | Rare | | ||
 |9| | | Epic | | ||
-|10| | Legendary | | | ||
+|10| | | Legendary | | ||
 
 ### Pack 4
 |#| Duck | Sprite | Rarity | Price | Income |
@@ -107,7 +107,7 @@
 |7| | | Rare | | ||
 |8| | | Rare | | ||
 |9| | | Epic | | ||
-|10| | Legendary | | | ||
+|10| | | Legendary | | ||
 
 ### Pack 5
 |#| Duck | Sprite | Rarity | Price | Income |
@@ -121,7 +121,7 @@
 |7| | | Rare | | ||
 |8| | | Rare | | ||
 |9| | | Epic | | ||
-|10| | Legendary | | | ||
+|10| | | Legendary | | ||
 
 ## Rarity Table
 | Rarity    | Chances (%) |
