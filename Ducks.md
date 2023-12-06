@@ -133,9 +133,9 @@
 | Legendary | 1           |
 
 ## Shiny Table
-| Coloring | Chances (%) |
-| -------- | ----------- |
-| Standard | 89.499      |
-| Shiny    | 10          |
-| Golden   | 0.5         |
-| Rainbow  | 0.001       |
+| Coloring | Chances (%) | Value Multiplier |
+| -------- | ----------- | ---------------- |
+| Standard | 89.499      | 1                |
+| Shiny    | 10          | 2                |
+| Golden   | 0.5         | 5                |
+| Rainbow  | 0.001       | 10               |
