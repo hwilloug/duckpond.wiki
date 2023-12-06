@@ -65,7 +65,7 @@
 ## Shiny Table
 | Coloring | Chances (%) |
 | -------- | ----------- |
-| Standard | 89.4999     |
+| Standard | 89.499      |
 | Shiny    | 10          |
 | Golden   | 0.5         |
-| Rainbow  | 0.0001      |
+| Rainbow  | 0.001       |
