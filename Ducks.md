@@ -1,5 +1,5 @@
-|#| Duck             | Sprite                                                                                                 | Conservation Status      | Rarity |
-|---| ---------------- | ------------------------------------------------------------------------------------------------------ | ----------- |
+|#| Duck | Sprite | Conservation Status | Rarity |
+|-| ---- | ------ | ------------------- | ------ |
 |1| Bufflehead       | ![bufflehead](https://github.com/hwilloug/duckpond/blob/main/AespriteSrc/bufflehead-Sheet.png?raw=true)| LC        | |
 |2| Canvasback       | ![canvasback](https://github.com/hwilloug/duckpond/blob/main/AespriteSrc/canvasback-Sheet.png?raw=true)| LC        | |
 |3| Hooded Merganser | ![hooded merganser](https://github.com/hwilloug/duckpond/blob/main/AespriteSrc/hooded_merganser-Sheet.png?raw=true) | LC || | 
